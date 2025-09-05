@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOBBMAYA | Eco-Friendly Pest Control Solutions</title>
+    <meta name="description" content="KOBBMAYA creates humane, eco-friendly pest control that works—safe for families, pets, and the planet. Join our waitlist for launch updates.">
+    <meta property="og:title" content="KOBBMAYA | Eco-Friendly Pest Control Solutions">
+    <meta property="og:description" content="Humane, non-toxic pest control that actually works. Safe for families, pets, and the environment.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?auto=format&fit=crop&w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="KOBBMAYA | Eco-Friendly Pest Control Solutions">
+    <meta name="twitter:description" content="Humane, non-toxic pest control that actually works.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?auto=format&fit=crop&w=1200&q=80">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #82BCB4 0%, #1F8A70 100%);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #82BCB4;
+            transition: width .3s;
+        }
+        
+        .animated-leaf {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Transparent header state (before scroll) */
+        .nav-transparent .nav-link { color: #fff !important; }
+        .nav-transparent .brand { color: #fff !important; }
+        .nav-transparent #mobile-menu-button { color: #fff !important; }
+
+        /* Ensure logo fits header height */
+        #navbar-inner .navbar-logo { max-height: 100%; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="navbar-inner" class="relative flex justify-center items-center h-20">
+                <div class="flex-shrink-0">
+  <a href="#home" class="flex items-center">
+<img src="Adobe Express - file (1).png" alt="KOBBMAYA logo" class="navbar-logo h-10 md:h-12 lg:h-14 w-auto mr-2 block transition-all duration-300">
+    <span class="brand text-xl font-bold text-gray-800">KOBBMAYA</span>
+  </a>
+</div>
+                <div class="hidden md:block">
+                    <div class="ml-8 md:ml-12 flex items-center space-x-8">
+                        <a href="#home" class="nav-link text-gray-800 hover:text-green-600 px-3 py-2 font-medium">Home</a>
+                        <a href="#about" class="nav-link text-gray-800 hover:text-green-600 px-3 py-2 font-medium">About</a>
+                        <a href="#promise" class="nav-link text-gray-800 hover:text-green-600 px-3 py-2 font-medium">Promise</a>
+                        <a href="#products" class="nav-link text-gray-800 hover:text-green-600 px-3 py-2 font-medium">Products</a>
+                        <a href="#technology" class="nav-link text-gray-800 hover:text-green-600 px-3 py-2 font-medium">Technology</a>
+                        <a href="#contact" class="nav-link text-gray-800 hover:text-green-600 px-3 py-2 font-medium">Contact</a>
+                        <a href="#contact" class="ml-4 bg-green-600 text-white hover:bg-green-700 px-4 py-2 rounded-full font-semibold transition">Join Waitlist</a>
+                    </div>
+                </div>
+                <div class="md:hidden absolute right-4 top-1/2 -translate-y-1/2">
+                    <button id="mobile-menu-button" class="text-gray-800 hover:text-green-600 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-gray-800 hover:text-green-600 font-medium">Home</a>
+                <a href="#about" class="block px-3 py-2 text-gray-800 hover:text-green-600 font-medium">About</a>
+                <a href="#promise" class="block px-3 py-2 text-gray-800 hover:text-green-600 font-medium">Promise</a>
+                <a href="#products" class="block px-3 py-2 text-gray-800 hover:text-green-600 font-medium">Products</a>
+                <a href="#technology" class="block px-3 py-2 text-gray-800 hover:text-green-600 font-medium">Technology</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-800 hover:text-green-600 font-medium">Contact</a>
+                <a href="#contact" class="block mt-2 mx-3 text-center bg-green-600 text-white hover:bg-green-700 rounded-full py-2 font-semibold transition">Join Waitlist</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 hero-gradient text-white scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Humane Pest Control <br> That Actually Works
+                    </h1>
+                    <p class="text-xl mb-8">
+                        KOBBMAYA's eco-friendly solutions keep pests away naturally, without harming your family, pets, or the environment.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#products" class="bg-white text-green-700 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition duration-300">
+                            Explore Products
+                        </a>
+                        <a href="#technology" class="border-2 border-white text-white hover:bg-white hover:text-green-700 px-8 py-3 rounded-full font-semibold transition duration-300">
+                            Our Technology
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 relative">
+                    <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Eco-friendly pest control" class="rounded-xl shadow-2xl w-full h-auto" fetchpriority="high" decoding="async">
+                    <div class="absolute -bottom-5 -left-5 bg-green-100 p-4 rounded-full shadow-lg animated-leaf">
+                        <i class="fas fa-leaf text-green-600 text-4xl"></i>
+                    </div>
+                    <div class="absolute -top-5 -right-5 bg-white p-4 rounded-full shadow-lg">
+                        <i class="fas fa-shield-alt text-green-600 text-4xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">"Nature’s Way to Keep Pests Away"</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Our Mission</h3>
+                    <p class="text-gray-600 mb-6">
+At KOBBMAYA, we are redefining pest control with a commitment to eco-conscious innovation.  Our products are crafted using natural essential oils that are safe for people, pets, and even the pests themselves—offering a humane, non-toxic alternative to traditional chemical and trap solutions.
+                    </p>
+                    <div class="bg-green-50 p-6 rounded-lg border-l-4 border-green-500">
+                        <p class="text-gray-700 italic">
+                            "We believe pest control shouldn't mean choosing between effectiveness and environmental responsibility. With KOBBMAYA, you don't have to."
+                        </p>
+                        <p class="text-green-600 font-medium mt-2">— The KOBBMAYA Team</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-green-100 p-6 rounded-lg">
+                            <div class="text-green-600 text-3xl mb-3">
+                                <i class="fas fa-recycle"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2">Eco-Friendly</h4>
+                            <p class="text-gray-600 text-sm">Biodegradable materials and natural ingredients</p>
+                        </div>
+                        <div class="bg-green-100 p-6 rounded-lg">
+                            <div class="text-green-600 text-3xl mb-3">
+                                <i class="fas fa-paw"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2">Pet Safe</h4>
+                            <p class="text-gray-600 text-sm">Non-toxic formulas safe for all family members</p>
+                        </div>
+                        <div class="bg-green-100 p-6 rounded-lg">
+                            <div class="text-green-600 text-3xl mb-3">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2">Scientifically Proven</h4>
+                            <p class="text-gray-600 text-sm">Essential oil blends with documented efficacy</p>
+                        </div>
+                        <div class="bg-green-100 p-6 rounded-lg">
+                            <div class="text-green-600 text-3xl mb-3">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2">Innovative</h4>
+                            <p class="text-gray-600 text-sm">Patent-pending diffusion technology</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Promise Section -->
+    <section id="promise" class="py-20 bg-green-50 scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-3">Our Brand Promise</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-green-600 text-3xl mb-3"><i class="fas fa-leaf"></i></div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-1">Biologically and environmentally friendly</h3>
+                    <p class="text-gray-600 text-sm">Every product is formulated with nature in mind, ensuring safety without compromising effectiveness.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-green-600 text-3xl mb-3"><i class="fas fa-sliders-h"></i></div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-1">Tailored solutions</h3>
+                    <p class="text-gray-600 text-sm">We offer distinct essential oil blends for both consumer and commercial use, each optimized for specific pest types.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-green-600 text-3xl mb-3"><i class="fas fa-sync-alt"></i></div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-1">Consistent innovation</h3>
+                    <p class="text-gray-600 text-sm">All products feature our patent-pending wick diffusion system, delivering long-lasting, consistent protection across all applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-gray-50 scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Pest Chaser Line</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Custom essential oil blends tailored to different pest types</p>
+                <div class="w-20 h-1 bg-green-500 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition duration-500">
+                    <div class="h-48 bg-green-100 flex items-center justify-center">
+                        <i class="fas fa-spider text-6xl text-green-600"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Arachnid Away</h3>
+                        <p class="text-gray-600 mb-4">Our spider and scorpion repellent blend keeps eight-legged visitors at bay without harmful chemicals.</p>
+                        <div class="flex items-center text-yellow-400 mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="text-gray-600 ml-2">4.7</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-green-600">Coming Soon</span>
+                            <button class="bg-green-100 text-green-600 px-4 py-2 rounded-full text-sm font-medium hover:bg-green-200 transition">Notify Me</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition duration-500">
+                    <div class="h-48 bg-green-100 flex items-center justify-center">
+                        <i class="fas fa-mosquito text-6xl text-green-600"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Buzz Off</h3>
+                        <p class="text-gray-600 mb-4">The ultimate mosquito and flying insect repellent for outdoor spaces and patios.</p>
+                        <div class="flex items-center text-yellow-400 mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="text-gray-600 ml-2">4.9</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-green-600">Coming Soon</span>
+                            <button class="bg-green-100 text-green-600 px-4 py-2 rounded-full text-sm font-medium hover:bg-green-200 transition">Notify Me</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition duration-500">
+                    <div class="h-48 bg-green-100 flex items-center justify-center">
+                        <i class="fas fa-rodent text-6xl text-green-600"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Rodent Repel</h3>
+                        <p class="text-gray-600 mb-4">Humane mouse and rat deterrent that keeps rodents out without traps or poison.</p>
+                        <div class="flex items-center text-yellow-400 mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="text-gray-600 ml-2">4.2</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-green-600">Coming Soon</span>
+                            <button class="bg-green-100 text-green-600 px-4 py-2 rounded-full text-sm font-medium hover:bg-green-200 transition">Notify Me</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="py-20 bg-white scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Innovative Technology</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Patent-pending wick diffusion system for long-lasting protection</p>
+                <div class="w-20 h-1 bg-green-500 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <div class="bg-gray-100 p-8 rounded-xl">
+                        <div class="relative h-64">
+                            <div class="absolute top-0 left-0 w-32 h-32 bg-green-100 rounded-full opacity-50"></div>
+                            <div class="absolute bottom-0 right-0 w-32 h-32 bg-green-100 rounded-full opacity-50"></div>
+                            <div class="relative z-10 flex items-center justify-center h-full">
+                                <img src="https://images.unsplash.com/photo-1581093196278-c3a79eacad15?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Diffusion technology" class="rounded-lg shadow-lg w-full h-auto" loading="lazy" decoding="async">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">How Our Wick Diffusion Works</h3>
+                    <div class="space-y-6">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600">
+                                    <i class="fas fa-flask"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-800">Slow-Release Formula</h4>
+                                <p class="text-gray-600 mt-1">Our proprietary wick system ensures a consistent release of essential oils over weeks, not days.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-800">Optimized Diffusion</h4>
+                                <p class="text-gray-600 mt-1">Engineered to maximize coverage area while minimizing product waste.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600">
+                                    <i class="fas fa-sync-alt"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-800">Refillable Design</h4>
+                                <p class="text-gray-600 mt-1">Reduce waste with our eco-friendly refill system that extends product life.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-800">Targeted Protection</h4>
+                                <p class="text-gray-600 mt-1">Different formulations specifically engineered for different pest types.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why KOBBMAYA Stands Out (inline block) -->
+    <div class="py-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Why KOBBMAYA Stands Out</h2>
+            <p class="text-lg text-gray-600">
+                Thanks to our proprietary delivery technology, our “Pest Chaser” product line leads the market with superior longevity and sustained performance. While packaging may vary by application, our core identity and delivery system remain unified, reinforcing brand trust and recognition.
+            </p>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What People Are Saying</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Finally, a pest control solution I can feel good about using around my kids and pets. The mosquito repellent actually works better than the chemical sprays we used before!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="h-10 w-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-3">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-800">Sarah J.</h4>
+                            <p class="text-sm text-gray-500">Virginia Beach, VA</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "As an organic farmer, I've been searching for pest control that aligns with my values. KOBBMAYA's rodent repellent has kept my barn clean without compromising my organic certification."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="h-10 w-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-3">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-800">Mark T.</h4>
+                            <p class="text-sm text-gray-500">Organic Farmer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "The spider repellent has transformed our basement. No more webs everywhere, and no more worrying about my dog getting into toxic chemicals. The refill system is genius!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="h-10 w-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-3">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-800">Lisa & Dan</h4>
+                            <p class="text-sm text-gray-500">Richmond, VA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">We'd love to hear from you about our upcoming launch</p>
+                <div class="w-20 h-1 bg-green-500 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="md:flex">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-800">Location</h4>
+                                <p class="text-gray-600 mt-1">Virginia, USA</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-800">Email</h4>
+                                <p class="text-gray-600 mt-1">info@kobbmayallc.com</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-800">Phone</h4>
+                                <p class="text-gray-600 mt-1">(555) 123-4567</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-gray-800 mt-12 mb-6">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="h-10 w-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center hover:bg-green-200 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="h-10 w-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center hover:bg-green-200 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="h-10 w-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center hover:bg-green-200 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="h-10 w-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center hover:bg-green-200 transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700">Subject</label>
+                            <input type="text" id="subject" name="subject" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-green-500 focus:border-green-500"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-green-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex items-center justify-between">
+                <div class="md:w-1/2 mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-2">Stay Updated</h3>
+                    <p>Sign up for our newsletter to receive updates on our product launch and special offers.</p>
+                </div>
+                <div class="md:w-1/2">
+                    <form class="flex">
+                        <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-l-md focus:outline-none text-gray-800">
+                        <button type="submit" class="bg-green-800 hover:bg-green-900 px-6 py-3 rounded-r-md font-medium transition">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center">
+                        <i class="fas fa-leaf text-green-400 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold">KOBBMAYA</span>
+                    </div>
+                    <p class="mt-4 text-gray-400 max-w-xs">
+                        Eco-friendly pest control solutions that are safe for your family, pets, and the environment.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-8 md:grid-cols-3">
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase mb-4">Company</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#about" class="text-gray-400 hover:text-green-400 transition">About</a></li>
+                            <li><a href="#technology" class="text-gray-400 hover:text-green-400 transition">Technology</a></li>
+                            <li><a href="#products" class="text-gray-400 hover:text-green-400 transition">Products</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-green-400 transition">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase mb-4">Support</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-green-400 transition">FAQs</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-green-400 transition">Shipping</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-green-400 transition">Returns</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-green-400 transition">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase mb-4">Legal</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-green-400 transition">Privacy</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-green-400 transition">Terms</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-green-400 transition">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-700">
+                <p class="text-gray-400 text-sm text-center">
+                    &copy; 2025 KOBBMAYA, LLC. All rights reserved. Virginia-based startup developing eco-friendly pest repellent products.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Solid, consistent header across pages (no scroll-based color/height changes)
+        // Keeping code minimal to avoid inconsistent states when navigating within the page.
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        mobileMenuButton.addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            const isHidden = menu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', String(!isHidden));
+            // No-op for header state; header remains solid for consistency
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuButton.setAttribute('aria-expanded', 'false');
+                    }
+                    
+                    // Scroll to target
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Active link highlighting on scroll
+        const sections = ['home','about','promise','products','technology','contact'];
+        const linkMap = new Map();
+        sections.forEach(id => {
+            document.querySelectorAll(`a[href="#${id}"]`).forEach(a => {
+                linkMap.set(id, (linkMap.get(id) || []).concat(a));
+            });
+        });
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                const id = entry.target.getAttribute('id');
+                const links = linkMap.get(id) || [];
+                if (entry.isIntersecting) {
+                    links.forEach(a => a.classList.add('text-green-600','font-semibold'));
+                } else {
+                    links.forEach(a => a.classList.remove('text-green-600','font-semibold'));
+                }
+            });
+        }, { rootMargin: '-40% 0px -55% 0px', threshold: 0.01 });
+        sections.forEach(id => {
+            const el = document.getElementById(id);
+            if (el) observer.observe(el);
+        });
+
+        // Form submission handling
+        const contactForm = document.querySelector('form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Here you would normally send the form data to your server
+                // For this demo, we'll just show an alert
+                alert('Thank you for your message! We will get back to you soon.');
+                this.reset();
+            });
+        }
+
+        // Newsletter form submission
+        const newsletterForm = document.querySelector('.bg-green-600 form');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const emailInput = this.querySelector('input[type="email"]');
+                
+                // Validate email
+                if (emailInput.value && emailInput.value.includes('@')) {
+                    alert('Thank you for subscribing to our newsletter!');
+                    emailInput.value = '';
+                } else {
+                    alert('Please enter a valid email address.');
+                }
+            });
+        }
+
+        // Product notify buttons
+        document.querySelectorAll('.product-card button').forEach(button => {
+            button.addEventListener('click', function() {
+                const productName = this.closest('.product-card').querySelector('h3').textContent;
+                alert(`We'll notify you when ${productName} becomes available!`);
+            });
+        });
+    </script>
+</body>
+</html>
